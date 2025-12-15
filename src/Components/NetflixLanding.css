@@ -1,0 +1,509 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  background-color: #000 !important;
+}
+
+
+.netflix-background {
+  background-image: url('../assets/netflix_login.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+.netflix-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.netflix-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  align-items: center;
+}
+
+.netflix-logo {
+  height: 40px;
+}
+
+.netflix-lang-signin {
+  display: flex;
+  align-items: center;
+}
+
+.netflix-lang-select {
+  padding: 0.5rem;
+  margin-right: 1rem;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+.netflix-signinbtn {
+  padding: 6px 22px;
+  font-size: 17px;
+  font-weight: bold;
+  background: #e50914;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.netflix-main-content {
+  display: flex;
+padding: 0 1.5rem;  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.netflix-title {
+  font-size: 3rem;
+  color: #fff;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  font-family: 'Bebas Neue', arial black;
+}
+
+.netflix-subtitle {
+  color: #fff;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.netflix-description {
+  color: #fff;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.netflix-form {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto;
+  height: 50px; /* Same fixed height */
+}
+
+.netflix-email {
+  height: 100%;
+  font-size: 1rem;
+  padding: 0 4rem;
+  border: 0 10;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+  flex: 1;
+  background: transparent;
+}
+
+.netflix-getbtn {
+  padding: 16px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #e50914;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+
+.netflix-section {
+  background: #000;
+  color: white;
+  padding: 40px 60px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Carousel */
+.trending-card {
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.trending-card:hover {
+  transform: scale(1.07);
+}
+
+.card-image {
+  width: 160px;
+  height: 230px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card-rank {
+  position: absolute;
+  bottom: 10px;
+  left: -15px;
+  font-size: 70px;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0px 0px 10px black;
+}
+
+/* Reasons Section */
+.reasons-heading {
+  margin-top: 50px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.reasons-grid {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.reason-card {
+  background: linear-gradient(to bottom right, #1c052d, #000);
+  border-radius: 12px;
+  padding: 25px;
+  width: 25%;
+  min-height: 170px;
+  transition: transform 0.3s;
+}
+
+.reason-card:hover {
+  transform: scale(1.05);
+}
+/* FAQ css */
+.faq-section {
+  background: #000;
+  color: white;
+  padding: 60px 60px;
+}
+
+.faq-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.faq-item {
+  background: #2d2d2d;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.faq-item:hover {
+  background: #3a3a3a;
+}
+
+.faq-question {
+  padding: 20px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-icon {
+  font-size: 32px;
+  font-weight: lighter;
+}
+
+.faq-answer {
+  background: #2d2d2d;
+  padding: 20px;
+  font-size: 17px;
+  line-height: 1.5;
+  border-top: 1px solid #000;
+}
+/* Footer css */
+.footer {
+  background: #000;
+  color: #b3b3b3;
+  padding: 60px 12%;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top p {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.email-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.email-form input {
+  flex: 1;
+  padding: 16px;
+  font-size: 16px;
+  background: #111;
+  border: 1px solid #666;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.email-form button {
+  padding: 16px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #e50914;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.email-form button:hover {
+  background: #f40612;
+}
+
+.footer-call p a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-links ul {
+  list-style: none;
+  line-height: 2.2;
+}
+
+.footer-links ul li {
+  cursor: pointer;
+}
+
+.footer-links ul li:hover {
+  text-decoration: underline;
+}
+
+.footer-lang select {
+  background: transparent;
+  border: 1px solid #666;
+  padding: 6px 12px;
+  color: #fff;
+  border-radius: 3px;
+  margin-bottom: 20px;
+}
+
+.footer-country {
+  margin-bottom: 20px;
+}
+
+.footer-note a {
+  color: #b3b3b3;
+}
+.faq-section,
+.footer {
+  margin: 0;
+  padding-top: 40px; /* keep spacing but remove external margin */
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { background: #000; }
+
+.footer { background: #000 !important; margin-top: 0 !important; }
+/* Remove unwanted header border line */
+.netflix-header {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.netflix-header * {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* ------------------------------- */
+/* 🔥 RESPONSIVE DESIGN ADDED HERE */
+/* ------------------------------- */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+
+  .netflix-title {
+    font-size: 2.6rem;
+  }
+
+  .netflix-subtitle {
+    font-size: 1.3rem;
+  }
+
+  .trending-card img {
+    width: 140px;
+    height: 200px;
+  }
+
+  .reasons-grid {
+    flex-wrap: wrap;
+  }
+
+  .reason-card {
+    width: 48%;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+}
+
+/* Mobile Large (max-width: 768px) */
+@media (max-width: 768px) {
+
+  .netflix-header {
+    padding: 1.2rem;
+  }
+
+  .netflix-logo {
+    height: 32px;
+  }
+
+  .netflix-main-content {
+    margin-top: 2.5rem;
+    padding: 0 1rem;
+  }
+
+  .netflix-title {
+    font-size: 2.2rem;
+  }
+
+  .netflix-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .netflix-description {
+    font-size: 1rem;
+  }
+
+  .netflix-form {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
+
+  .netflix-email {
+    padding: 14px;
+    border-radius: 4px;
+  }
+
+  .netflix-getbtn {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Trending */
+  .section-title {
+    font-size: 22px;
+  }
+  .card-image {
+    width: 130px;
+    height: 190px;
+  }
+
+  .card-rank {
+    font-size: 55px;
+    left: -10px;
+  }
+
+  /* Reasons */
+  .reasons-grid {
+    flex-direction: column;
+  }
+
+  .reason-card {
+    width: 100%;
+  }
+
+  /* FAQ */
+  .faq-question {
+    font-size: 16px;
+  }
+  .faq-answer {
+    font-size: 15px;
+  }
+
+  /* Footer */
+  .email-form {
+    flex-direction: column;
+  }
+
+  .email-form input,
+  .email-form button {
+    width: 100%;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+/* Mobile Small (max-width: 480px) */
+@media (max-width: 480px) {
+
+  .netflix-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .netflix-lang-signin {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .netflix-title {
+    font-size: 1.8rem;
+    line-height: 2rem;
+  }
+
+  .trending-card img {
+    width: 110px;
+    height: 160px;
+  }
+
+  .faq-section {
+    padding: 40px 20px;
+  }
+
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-top p {
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+

@@ -1,0 +1,108 @@
+.netflix-container {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #000;
+    background-color: #fff;
+    height: 190vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.netflix-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 3rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.signout-btn {
+    background: none;
+    border: none;
+    color: #000;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.content {
+    flex: 1;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.check-icon {
+    font-size: 2.5rem;
+    color: #e50914;
+    border: 2px solid #e50914;
+    border-radius: 50%;
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    line-height: 55px;
+}
+
+.step-text {
+    margin-top: 1rem;
+    color: #333;
+    font-size: 1rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0.8rem 0 1.5rem;
+}
+
+.benefits {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 2.5rem;
+    width: fit-content;
+    text-align: left;
+}
+
+.benefits li {
+    margin: 0.8rem 0;
+    font-size: 1.05rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.benefits li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e50914;
+    font-weight: bold;
+}
+
+/* Next button */
+.next-btn {
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    padding: 0.9rem 4rem;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.next-btn:hover {
+    background-color: #f6121d;
+}
+
+.footer {
+    height: 40px;
+    background-color: #f2f2f2;
+}
